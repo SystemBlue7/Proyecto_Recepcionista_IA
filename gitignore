@@ -1,0 +1,32 @@
+# Archivos temporales de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+
+# Entorno virtual
+IA/
+
+# Carpetas de compilación y distribución
+build/
+dist/
+
+# Configuración y credenciales
+.env
+*.env
+config.json
+
+# Datos locales y archivos generados
+data/
+!data/.gitkeep
+logs/
+!logs/.gitkeep
+
+# Configuración de editores
+.vscode/
+.idea/
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db

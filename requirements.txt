@@ -1,0 +1,5 @@
+SpeechRecognition
+sounddevice
+soundfile
+numpy
+pyttsx3

@@ -1,0 +1,28 @@
+# Ignorar entornos virtuales
+IA/
+env/
+venv/
+.venv/
+
+# Ignorar archivos de Python compilados
+__pycache__/
+*.pyc
+
+# Ignorar dependencias pesadas
+*.pyo
+*.pyd
+
+# Ignorar archivos de logs
+*.log
+
+# Ignorar bases de datos temporales
+*.db
+*.sqlite3
+
+# Ignorar archivos grandes no necesarios
+*.mp4
+*.avi
+*.zip
+
+# Ignorar carpetas ocultas
+.DS_Store
